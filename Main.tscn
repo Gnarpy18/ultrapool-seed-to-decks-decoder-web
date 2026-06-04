@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://mx1gpsbfg1cy"]
+
+[ext_resource type="Texture2D" uid="uid://cqi3xtwhukhgp" path="res://shop_floor.png" id="1_glv2v"]
+[ext_resource type="Script" uid="uid://buaxij8ny2x02" path="res://main.gd" id="2_uu6xs"]
+[ext_resource type="Texture2D" uid="uid://fvk8hn8upfuu" path="res://classic.png" id="3_fos0i"]
+[ext_resource type="Texture2D" uid="uid://bgpu0e5mr1e48" path="res://nature.png" id="4_3dxm6"]
+[ext_resource type="Texture2D" uid="uid://bt4j0tb47qh1i" path="res://tech.png" id="5_lgr22"]
+[ext_resource type="Texture2D" uid="uid://but3r04lt3dj5" path="res://spooky.png" id="6_03owx"]
+[ext_resource type="Texture2D" uid="uid://ckycgusk26whm" path="res://friends.png" id="7_wkp8b"]
+[ext_resource type="Texture2D" uid="uid://crjgomgqsx7hu" path="res://food.png" id="8_20pc6"]
+[ext_resource type="Texture2D" uid="uid://bnry188sscv3y" path="res://space.png" id="9_5vvyt"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_03owx"]
+bg_color = Color(0.12591082, 0.12591085, 0.12591076, 1)
+
+[node name="Main" type="Node2D" unique_id=1725328357]
+script = ExtResource("2_uu6xs")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=952052061]
+texture_repeat = 2
+texture = ExtResource("1_glv2v")
+region_enabled = true
+region_rect = Rect2(0, 0, 5000, 5000)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1088906140]
+
+[node name="Button" type="Button" parent="." unique_id=1329241123]
+offset_left = -77.0
+offset_top = 95.0
+offset_right = 82.0
+offset_bottom = 164.0
+text = "do the thing button"
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=83776982]
+offset_left = -147.0
+offset_top = 15.0
+offset_right = 145.0
+offset_bottom = 74.0
+placeholder_text = "seed"
+
+[node name="Label" type="Label" parent="." unique_id=1854865034]
+offset_left = -90.0
+offset_top = -208.0
+offset_right = 91.0
+offset_bottom = -185.0
+text = "Chosen deck(click on it)"
+
+[node name="classic" type="Button" parent="." unique_id=130058613]
+offset_left = -354.0
+offset_top = -150.0
+offset_right = -274.0
+offset_bottom = -59.333336
+theme_override_styles/normal = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/focus = SubResource("StyleBoxFlat_03owx")
+icon = ExtResource("3_fos0i")
+expand_icon = true
+
+[node name="nature" type="Button" parent="." unique_id=658512275]
+offset_left = -250.0
+offset_top = -150.0
+offset_right = -170.0
+offset_bottom = -59.333336
+theme_override_styles/normal = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/focus = SubResource("StyleBoxFlat_03owx")
+icon = ExtResource("4_3dxm6")
+expand_icon = true
+
+[node name="tech" type="Button" parent="." unique_id=1350760684]
+offset_left = -147.0
+offset_top = -150.0
+offset_right = -67.0
+offset_bottom = -59.333336
+theme_override_styles/normal = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/focus = SubResource("StyleBoxFlat_03owx")
+icon = ExtResource("5_lgr22")
+expand_icon = true
+
+[node name="spooky" type="Button" parent="." unique_id=734577073]
+offset_left = -41.0
+offset_top = -150.0
+offset_right = 39.0
+offset_bottom = -59.333336
+theme_override_styles/normal = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/focus = SubResource("StyleBoxFlat_03owx")
+icon = ExtResource("6_03owx")
+expand_icon = true
+
+[node name="friends" type="Button" parent="." unique_id=1532786242]
+offset_left = 65.0
+offset_top = -150.0
+offset_right = 145.0
+offset_bottom = -59.333336
+theme_override_styles/normal = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/focus = SubResource("StyleBoxFlat_03owx")
+icon = ExtResource("7_wkp8b")
+expand_icon = true
+
+[node name="food" type="Button" parent="." unique_id=1243296895]
+offset_left = 167.0
+offset_top = -150.0
+offset_right = 247.0
+offset_bottom = -59.333336
+theme_override_styles/normal = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/focus = SubResource("StyleBoxFlat_03owx")
+icon = ExtResource("8_20pc6")
+expand_icon = true
+
+[node name="space" type="Button" parent="." unique_id=868731194]
+offset_left = 269.0
+offset_top = -150.0
+offset_right = 349.0
+offset_bottom = -59.333336
+theme_override_styles/normal = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_03owx")
+theme_override_styles/focus = SubResource("StyleBoxFlat_03owx")
+icon = ExtResource("9_5vvyt")
+expand_icon = true
+
+[connection signal="pressed" from="Button" to="." method="_on_pressed"]
+[connection signal="pressed" from="classic" to="." method="_on_classic_pressed"]
+[connection signal="pressed" from="nature" to="." method="_on_nature_pressed"]
+[connection signal="pressed" from="tech" to="." method="_on_tech_pressed"]
+[connection signal="pressed" from="spooky" to="." method="_on_spooky_pressed"]
+[connection signal="pressed" from="friends" to="." method="_on_friends_pressed"]
+[connection signal="pressed" from="food" to="." method="_on_food_pressed"]
+[connection signal="pressed" from="space" to="." method="_on_space_pressed"]
